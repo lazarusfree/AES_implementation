@@ -2,7 +2,7 @@
 
 ## 1. Implementation Process
 
-I implemented the solution in Python using the `pycryptodome` cryptographic library. The program is stored in [aes_ecb_demo.py](C:/Users/REZZA/Documents/New%20project/aes_ecb_demo.py). It encrypts the message:
+We implemented the solution in Python using the `pycryptodome` cryptographic library. The program is stored in [aes_ecb_demo.py](C:/Users/REZZA/Documents/New%20project/aes_ecb_demo.py). It encrypts the message:
 
 `This is a confidential document!`
 
